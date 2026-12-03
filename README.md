@@ -6,45 +6,54 @@
 
 ## Tentang Proyek
 
-Jelaskan secara singkat mengenai proyek ini, tujuan pembuatannya, serta permasalahan yang ingin diselesaikan.
+**KAI Logistik Fuzzy C-Means** adalah proyek *data science* berbasis *end-to-end pipeline* yang dirancang untuk mengelompokkan data pengiriman kargo pada loket KAI Logistik menggunakan algoritma **Fuzzy C-Means (FCM)**.
+
+Proyek ini bertujuan untuk membantu optimalisasi penataan ruang muat gerbong kereta api. Dengan memanfaatkan derajat keanggotaan *fuzzy* pada fitur utama pengiriman (`berat`, `Jarak`, `biaya kirim`, dan `Tarif_Efektif_per_Kg`), sistem mampu memetakan paket ke dalam kategori klaster yang jelas sekaligus mengidentifikasi paket kategori transisi/*borderline* sebagai pengisi celah ruang gerbong (*gap filler*).
 
 ## Fitur Utama
 
-* **[Nama Fitur 1]**: Penjelasan singkat mengenai fitur pertama.
-* **[Nama Fitur 2]**: Penjelasan singkat mengenai fitur kedua.
-* **[Nama Fitur 3]**: Penjelasan singkat mengenai fitur ketiga.
-* **[Nama Fitur 4]**: Penjelasan singkat mengenai fitur keempat.
+* **Pembersihan Data & *Feature Engineering***: Normalisasi nama kolom dan teks, perbaikan *typo* tipe kiriman (misalnya `Peket` ke `Paket`), pemisahan kategori non-paket (`Hewan`, `Sepeda Motor`, `Elektronik`), perhitungan fitur `Tarif_Efektif_per_Kg`, serta penyaringan *outlier* menggunakan metode IQR.
+* **Klasterisasi *Fuzzy C-Means* (FCM)**: Implementasi algoritma FCM ($C=3$, $m=2.0$, $\epsilon=10^{-5}$, $\text{Iter}_{\max}=100$) dengan pengaman singularitas serta pelabelan klaster deterministik berdasarkan *centroid* `berat`.
+* **Validasi Kualitas & Uji Stabilitas**: Evaluasi jumlah klaster $C = 2..5$ menggunakan empat metrik validasi internal (*Partition Coefficient*, *Partition Entropy*, *Silhouette Score*, dan *Davies-Bouldin Index*) beserta uji stabilitas lintas *random seed*.
+* **ExDA & *Operational Action Matrix***: Analisis visual menggunakan reduksi dimensi PCA 2D dan pemetaan otomatis ke empat zona penataan gerbong (`BOTTOM_CENTER`, `MIDDLE_LAYER`, `TOP_NEAR_DOOR`, dan `INTERMEDIATE_GAP_FILLER`) yang diekspor ke dalam format `.csv` dan `.json`.
 
 ---
 
 ## Dokumentasi
 
-* **Panduan Pengguna**: [User Guide](https://www.notion.so/)
-* **Desain Antarmuka**: [Wireframe](./assets/mockups-design.png)
-* **Panduan Pengembang**: [DEVELOPER_GUIDE.md](./docs/DEVELOPER_GUIDE.md)
+* **Notebook Utama (Pipeline 8 Tahap)**: [KAI_Logistik_FCM_Workflow.ipynb](./KAI_Logistik_FCM_Workflow.ipynb)
+* **Dataset Observasi (Dummy)**: [dummy_observasi_kai_logistik.csv](./data/dummy_observasi_kai_logistik.csv)
+* **Hasil Klasterisasi (CSV)**: [hasil_klaster_kai_logistik.csv](./outdir/hasil_klaster_kai_logistik.csv)
+* **Hasil Klasterisasi & Metrik (JSON)**: [hasil_klaster_kai_logistik.json](./outdir/hasil_klaster_kai_logistik.json)
 
 ---
 
 ## Arsitektur dan Teknologi
 
-* [Teknologi 1]
-* [Teknologi 2]
-* [Teknologi 3]
+* **Python 3** & **Jupyter Notebook** — Lingkungan eksekusi utama *pipeline* analisis data
+* **NumPy** & **Pandas** — Pengolahan dataset observasi dan implementasi matematis algoritma *Fuzzy C-Means*
+* **Scikit-learn** — Reduksi dimensi (`PCA`) serta evaluasi metrik klaster (`silhouette_score`, `davies_bouldin_score`)
+* **Matplotlib** & **Seaborn** — Visualisasi *Exploratory Data Analysis* (EDA) dan *Explanatory Data Analysis* (ExDA)
 
 ---
 
 ## Struktur Repositori
 
 ```text
-├── .github/               # Konfigurasi GitHub dan CI/CD
-├── assets/                # Aset proyek seperti gambar dan desain
-├── docs/                  # Dokumentasi pendukung proyek
-├── src/                   # Kode sumber utama proyek
-├── tests/                 # Pengujian proyek
-├── CONTRIBUTING.md        # Panduan kontribusi
-├── LICENSE                # Lisensi proyek
-├── .gitignore             # File dan folder yang diabaikan Git
-└── README.md              # Dokumentasi utama proyek
+├── .github/
+│   └── workflows/                        # Konfigurasi GitHub dan CI/CD
+├── data/
+│   └── dummy_observasi_kai_logistik.csv  # Dataset observasi loket KAI Logistik
+├── docs/
+│   └── thumbnail.png                     # Banner/thumbnail proyek
+├── outdir/
+│   ├── hasil_klaster_kai_logistik.csv    # Output hasil klasterisasi (CSV)
+│   └── hasil_klaster_kai_logistik.json   # Output hasil klasterisasi & metrik (JSON)
+├── KAI_Logistik_FCM_Workflow.ipynb       # Notebook pipeline utama (8 tahap)
+├── CONTRIBUTING.md                       # Panduan kontribusi
+├── LICENSE                               # Lisensi proyek (MIT License)
+├── .gitignore                            # File dan folder yang diabaikan Git
+└── README.md                             # Dokumentasi utama proyek
 ```
 
 ---
@@ -55,29 +64,34 @@ Jelaskan secara singkat mengenai proyek ini, tujuan pembuatannya, serta permasal
 
 Pastikan perangkat telah memiliki:
 
-* [Teknologi atau runtime yang diperlukan]
-* [Dependency atau tools yang diperlukan]
+* Python 3.8+ dan `pip`
+* Jupyter Notebook atau JupyterLab (atau ekstensi Jupyter di VS Code)
+* Library Python: `numpy`, `pandas`, `matplotlib`, `seaborn`, `scikit-learn`
 
 ### Instalasi
 
 Clone repository:
 
 ```bash
-git clone <repository-url>
-cd <project-directory>
+git clone https://github.com/EkoRamadn/kai-logistik-fuzzy-c-means.git
+cd kai-logistik-fuzzy-c-means
 ```
 
-Instal seluruh dependensi yang diperlukan sesuai dengan teknologi yang digunakan oleh proyek.
+Instal seluruh dependensi Python yang diperlukan:
+
+```bash
+pip install numpy pandas matplotlib seaborn scikit-learn jupyter
+```
 
 ### Pengembangan
 
-Jalankan proyek dalam mode pengembangan menggunakan perintah yang sesuai dengan teknologi yang digunakan.
-
-Contoh:
+Jalankan Jupyter Notebook untuk membuka dan mengeksekusi seluruh tahapan *pipeline* secara interaktif:
 
 ```bash
-<development-command>
+jupyter notebook KAI_Logistik_FCM_Workflow.ipynb
 ```
+
+Setelah seluruh sel pada notebook dijalankan (*Run All*), hasil klasterisasi akan otomatis tersimpan ke direktori `outdir/` dalam format `.csv` dan `.json`.
 
 ---
 
