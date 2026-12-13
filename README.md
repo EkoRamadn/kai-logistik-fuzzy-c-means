@@ -22,6 +22,7 @@ Proyek ini bertujuan untuk membantu optimalisasi penataan ruang muat gerbong ker
 ## Dokumentasi
 
 * **Notebook Utama (Pipeline 8 Tahap)**: [KAI_Logistik_FCM_Workflow.ipynb](./KAI_Logistik_FCM_Workflow.ipynb)
+* **Notebook Laporan PDF & Pengujian Output**: [KAI_Logistik_FCM_Laporan_PDF.ipynb](./KAI_Logistik_FCM_Laporan_PDF.ipynb)
 * **Dataset Observasi (Dummy)**: [dummy_observasi_kai_logistik.csv](./data/dummy_observasi_kai_logistik.csv)
 * **Hasil Klasterisasi (CSV)**: [hasil_klaster_kai_logistik.csv](./outdir/hasil_klaster_kai_logistik.csv)
 * **Hasil Klasterisasi & Metrik (JSON)**: [hasil_klaster_kai_logistik.json](./outdir/hasil_klaster_kai_logistik.json)
@@ -92,6 +93,8 @@ jupyter notebook KAI_Logistik_FCM_Workflow.ipynb
 ```
 
 Setelah seluruh sel pada notebook dijalankan (*Run All*), hasil klasterisasi akan otomatis tersimpan ke direktori `outdir/` dalam format `.csv` dan `.json`.
+
+Untuk membuat dokumen pelaporan PDF, jalankan notebook utama terlebih dahulu, lalu buka dan jalankan semua sel pada `KAI_Logistik_FCM_Laporan_PDF.ipynb`. Notebook laporan menguji konsistensi hasil JSON/CSV sebelum membuat PDF lengkap di `outdir/laporan_hasil_program_kai_logistik.pdf`.
 
 ---
 

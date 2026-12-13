@@ -1,0 +1,111 @@
+no paket,outlet tujuan,kiriman,koli,berat,biaya kirim,Jarak,Tarif_Efektif_per_Kg,u1_Skala_Besar,u2_Ritel_Minimum,u3_Menengah,PC1,PC2,Label_Klaster,Kode_Zona_Gerbong,Rekomendasi_Penataan,Alasan_Operasional
+PKT0001,Yogyakarta,Paket,3,113.0,325000,517,2876.1061946902655,0.8858,0.0629,0.0513,0.8634,-0.1187,Klaster 1 (Skala Besar/Partai),BOTTOM_CENTER,Lantai Dasar - Tengah Gerbong,u1 = 0.89 (> 0.60)
+PKT0002,Madiun,Paket,2,109.6,347000,665,3166.058394160584,0.7853,0.1266,0.0882,0.9577,0.0528,Klaster 1 (Skala Besar/Partai),BOTTOM_CENTER,Lantai Dasar - Tengah Gerbong,u1 = 0.79 (> 0.60)
+PKT0003,Tegal kota,Paket,2,14.0,37500,290,2678.5714285714284,0.0414,0.1399,0.8188,-0.184,-0.0253,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.82 (> 0.60)
+PKT0004,Tasikmalaya,Paket,2,4.7,27000,265,5744.680851063829,0.0467,0.1956,0.7577,-0.3008,0.0431,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.76 (> 0.60)
+PKT0005,Cikampek,Paket,3,19.0,43500,95,2289.4736842105262,0.0167,0.0275,0.9557,-0.2496,-0.2649,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.96 (> 0.60)
+PKT0007,Yogyakarta,Paket,1,7.7,34000,517,4415.584415584415,0.0327,0.858,0.1093,-0.1222,0.2825,Klaster 2 (Paket Ritel Minimum),TOP_NEAR_DOOR,Lapisan Atas / Dekat Pintu,u2 = 0.86 (> 0.60)
+PKT0008,Tegal kota,Paket,3,31.2,82000,290,2628.2051282051284,0.0903,0.1845,0.7252,-0.0307,-0.0853,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.73 (> 0.60)
+PKT0009,Bekasi,Paket,3,19.5,41500,45,2128.2051282051284,0.0324,0.0481,0.9195,-0.2749,-0.3246,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.92 (> 0.60)
+PKT0010,Kebumen,Paket,2,50.8,160000,430,3149.6062992125985,0.4312,0.328,0.2408,0.2546,0.0052,Transisi / Borderline,INTERMEDIATE_GAP_FILLER,Zona Fleksibel (Pengisi Celah),|u_max1 - u_max2| = 0.10 < 0.15
+PKT0011,Cirebon,Paket,2,43.6,114000,219,2614.678899082569,0.1655,0.1632,0.6713,0.0415,-0.2067,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.67 (> 0.60)
+PKT0014,Jakarta Pusat,Paket,2,13.8,29500,25,2137.6811594202895,0.0373,0.0583,0.9044,-0.3319,-0.328,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.90 (> 0.60)
+PKT0016,Jakarta Pusat,Paket,3,18.9,37500,25,1984.1269841269843,0.0404,0.0585,0.901,-0.2929,-0.3471,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.90 (> 0.60)
+PKT0017,Bandung,Paket,4,129.3,272500,155,2107.501933488012,0.7498,0.1084,0.1418,0.6735,-0.5604,Klaster 1 (Skala Besar/Partai),BOTTOM_CENTER,Lantai Dasar - Tengah Gerbong,u1 = 0.75 (> 0.60)
+PKT0018,Malang,Paket,2,3.0,39000,810,13000.0,0.1518,0.6503,0.1979,-0.099,0.8106,Klaster 2 (Paket Ritel Minimum),TOP_NEAR_DOOR,Lapisan Atas / Dekat Pintu,u2 = 0.65 (> 0.60)
+PKT0019,Indramayu,Paket,4,116.1,257500,210,2217.9155900086134,0.8164,0.0803,0.1032,0.6149,-0.4584,Klaster 1 (Skala Besar/Partai),BOTTOM_CENTER,Lantai Dasar - Tengah Gerbong,u1 = 0.82 (> 0.60)
+PKT0021,Tegal kota,Paket,2,11.3,32500,290,2876.1061946902655,0.0397,0.1433,0.817,-0.2075,-0.0123,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.82 (> 0.60)
+PKT0022,Surabaya,Paket,1,6.9,38500,725,5579.710144927536,0.0342,0.9107,0.0551,-0.0237,0.5398,Klaster 2 (Paket Ritel Minimum),TOP_NEAR_DOOR,Lapisan Atas / Dekat Pintu,u2 = 0.91 (> 0.60)
+PKT0023,Tegal kota,Paket,2,24.9,67500,290,2710.843373493976,0.0609,0.1564,0.7827,-0.0848,-0.0625,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.78 (> 0.60)
+PKT0024,Pekalongan,Paket,2,73.7,179500,350,2435.5495251017637,0.7486,0.1172,0.1342,0.3613,-0.1642,Klaster 1 (Skala Besar/Partai),BOTTOM_CENTER,Lantai Dasar - Tengah Gerbong,u1 = 0.75 (> 0.60)
+PKT0026,Madiun,Paket,1,5.0,36000,665,7200.0,0.0312,0.9106,0.0582,-0.0913,0.5154,Klaster 2 (Paket Ritel Minimum),TOP_NEAR_DOOR,Lapisan Atas / Dekat Pintu,u2 = 0.91 (> 0.60)
+PKT0027,Depok,Paket,2,26.1,55000,40,2107.27969348659,0.0433,0.0567,0.9,-0.2245,-0.3519,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.90 (> 0.60)
+PKT0028,Bogor,Paket,3,21.3,48000,60,2253.521126760563,0.0279,0.0411,0.9309,-0.2497,-0.3119,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.93 (> 0.60)
+PKT0032,Cirebon,Paket,1,9.2,26500,219,2880.434782608696,0.0174,0.0489,0.9337,-0.2651,-0.0835,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.93 (> 0.60)
+PKT0033,Depok,Paket,2,100.8,185000,40,1835.3174603174605,0.5648,0.1484,0.2868,0.3408,-0.5918,Transisi Difus (Non-Dominan),INTERMEDIATE_GAP_FILLER,Zona Fleksibel (Pengisi Celah),u_max = 0.56 <= 0.60
+PKT0034,Malang,Paket,2,15.7,63000,810,4012.738853503185,0.0812,0.8246,0.0942,0.1244,0.5681,Klaster 2 (Paket Ritel Minimum),TOP_NEAR_DOOR,Lapisan Atas / Dekat Pintu,u2 = 0.82 (> 0.60)
+PKT0035,Depok,Paket,1,8.7,21000,40,2413.7931034482763,0.0324,0.056,0.9116,-0.3655,-0.2893,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.91 (> 0.60)
+PKT0036,Jakarta Timur,Paket,2,39.4,83500,30,2119.289340101523,0.0962,0.0943,0.8094,-0.1214,-0.4062,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.81 (> 0.60)
+PKT0037,Kebumen,Paket,2,16.5,51500,430,3121.212121212121,0.0742,0.5723,0.3534,-0.081,0.1287,Transisi Difus (Non-Dominan),INTERMEDIATE_GAP_FILLER,Zona Fleksibel (Pengisi Celah),u_max = 0.57 <= 0.60
+PKT0039,Surakarta-Solo,Paket,1,3.5,35500,571,10142.857142857143,0.0825,0.7444,0.1731,-0.1903,0.4813,Klaster 2 (Paket Ritel Minimum),TOP_NEAR_DOOR,Lapisan Atas / Dekat Pintu,u2 = 0.74 (> 0.60)
+PKT0040,Madiun,Paket,2,83.7,276500,665,3303.464755077658,0.7863,0.1363,0.0774,0.7203,0.1458,Klaster 1 (Skala Besar/Partai),BOTTOM_CENTER,Lantai Dasar - Tengah Gerbong,u1 = 0.79 (> 0.60)
+PKT0042,Purwokerto,Paket,3,24.5,74500,350,3040.816326530612,0.0899,0.3139,0.5963,-0.048,0.01,Transisi Difus (Non-Dominan),INTERMEDIATE_GAP_FILLER,Zona Fleksibel (Pengisi Celah),u_max = 0.60 <= 0.60
+PKT0043,Jakarta Timur,Paket,2,3.6,20000,30,5555.555555555556,0.0457,0.0896,0.8648,-0.4402,-0.2165,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.86 (> 0.60)
+PKT0044,Surakarta-Solo,Paket,2,6.4,35500,571,5546.875,0.0152,0.9452,0.0395,-0.1128,0.3706,Klaster 2 (Paket Ritel Minimum),TOP_NEAR_DOOR,Lapisan Atas / Dekat Pintu,u2 = 0.95 (> 0.60)
+PKT0045,Depok,Paket,2,1.8,22000,40,12222.222222222223,0.1479,0.2892,0.5628,-0.5328,-0.0516,Transisi Difus (Non-Dominan),INTERMEDIATE_GAP_FILLER,Zona Fleksibel (Pengisi Celah),u_max = 0.56 <= 0.60
+PKT0049,Surakarta-Solo,Paket,1,4.2,36500,571,8690.47619047619,0.0538,0.8243,0.1219,-0.1652,0.4465,Klaster 2 (Paket Ritel Minimum),TOP_NEAR_DOOR,Lapisan Atas / Dekat Pintu,u2 = 0.82 (> 0.60)
+PKT0050,Purwokerto,Paket,1,14.5,40500,350,2793.103448275862,0.0646,0.2938,0.6415,-0.1463,0.0415,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.64 (> 0.60)
+PKT0051,Tasikmalaya,Paket,2,2.2,26000,265,11818.181818181818,0.1322,0.41,0.4578,-0.3986,0.1863,Transisi / Borderline,INTERMEDIATE_GAP_FILLER,Zona Fleksibel (Pengisi Celah),|u_max1 - u_max2| = 0.05 < 0.15
+PKT0052,Malang,Paket,4,15.9,65500,810,4119.496855345912,0.0806,0.8268,0.0926,0.1279,0.5691,Klaster 2 (Paket Ritel Minimum),TOP_NEAR_DOOR,Lapisan Atas / Dekat Pintu,u2 = 0.83 (> 0.60)
+PKT0053,Depok,Paket,1,26.5,57500,40,2169.811320754717,0.0438,0.0568,0.8994,-0.2195,-0.3524,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.90 (> 0.60)
+PKT0056,Cikampek,Paket,3,83.6,161000,95,1925.8373205741627,0.5012,0.1537,0.3451,0.2492,-0.477,Transisi Difus (Non-Dominan),INTERMEDIATE_GAP_FILLER,Zona Fleksibel (Pengisi Celah),u_max = 0.50 <= 0.60
+PKT0057,Cimahi,Paket,4,48.2,111000,148,2302.9045643153527,0.1686,0.1374,0.694,0.0248,-0.303,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.69 (> 0.60)
+PKT0058,Purwokerto,Paket,2,3.7,30000,350,8108.108108108107,0.081,0.4839,0.4351,-0.2881,0.1919,Transisi / Borderline,INTERMEDIATE_GAP_FILLER,Zona Fleksibel (Pengisi Celah),|u_max1 - u_max2| = 0.05 < 0.15
+PKT0062,Surabaya,Paket,3,113.9,403500,725,3542.581211589113,0.7072,0.1719,0.1209,1.0953,0.0975,Klaster 1 (Skala Besar/Partai),BOTTOM_CENTER,Lantai Dasar - Tengah Gerbong,u1 = 0.71 (> 0.60)
+PKT0063,Semarang,Paket,2,2.7,31500,440,11666.666666666666,0.1198,0.5777,0.3025,-0.2917,0.3738,Transisi Difus (Non-Dominan),INTERMEDIATE_GAP_FILLER,Zona Fleksibel (Pengisi Celah),u_max = 0.58 <= 0.60
+PKT0064,Indramayu,Paket,2,18.5,48500,210,2621.6216216216217,0.0136,0.0309,0.9555,-0.1871,-0.1304,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.96 (> 0.60)
+PKT0065,Jakarta Timur,Paket,2,4.7,21500,30,4574.468085106383,0.0357,0.0676,0.8967,-0.419,-0.2419,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.90 (> 0.60)
+PKT0066,Surakarta-Solo,Paket,4,41.5,148000,571,3566.265060240964,0.2416,0.5998,0.1585,0.261,0.1985,Transisi Difus (Non-Dominan),INTERMEDIATE_GAP_FILLER,Zona Fleksibel (Pengisi Celah),u_max = 0.60 <= 0.60
+PKT0068,Surakarta-Solo,Paket,4,48.1,168000,571,3492.7234927234927,0.3665,0.4719,0.1616,0.3253,0.1733,Transisi / Borderline,INTERMEDIATE_GAP_FILLER,Zona Fleksibel (Pengisi Celah),|u_max1 - u_max2| = 0.11 < 0.15
+PKT0070,Cirebon,Paket,1,5.7,24500,219,4298.245614035088,0.0208,0.0669,0.9123,-0.3046,-0.0421,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.91 (> 0.60)
+PKT0071,Surabaya,Paket,4,72.6,256500,725,3533.0578512396696,0.6542,0.2357,0.1101,0.6647,0.2524,Klaster 1 (Skala Besar/Partai),BOTTOM_CENTER,Lantai Dasar - Tengah Gerbong,u1 = 0.65 (> 0.60)
+PKT0073,Bandung,Paket,1,2.8,24000,155,8571.428571428572,0.0836,0.2286,0.6878,-0.4127,-0.0095,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.69 (> 0.60)
+PKT0074,Bandung,Paket,1,1.8,24500,155,13611.111111111111,0.1597,0.3574,0.4829,-0.4866,0.1062,Transisi / Borderline,INTERMEDIATE_GAP_FILLER,Zona Fleksibel (Pengisi Celah),|u_max1 - u_max2| = 0.13 < 0.15
+PKT0075,Jakarta Pusat,Paket,1,13.6,28500,25,2095.5882352941176,0.0379,0.0593,0.9028,-0.3339,-0.3281,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.90 (> 0.60)
+PKT0076,Jakarta Timur,Paket,2,134.4,236000,30,1755.952380952381,0.6364,0.1454,0.2182,0.5772,-0.7072,Klaster 1 (Skala Besar/Partai),BOTTOM_CENTER,Lantai Dasar - Tengah Gerbong,u1 = 0.64 (> 0.60)
+PKT0077,Indramayu,Paket,1,7.9,24500,210,3101.26582278481,0.0157,0.044,0.9403,-0.2823,-0.0846,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.94 (> 0.60)
+PKT0078,Kutoarjo,Paket,2,78.1,210000,460,2688.860435339309,0.9034,0.0542,0.0424,0.4862,-0.0582,Klaster 1 (Skala Besar/Partai),BOTTOM_CENTER,Lantai Dasar - Tengah Gerbong,u1 = 0.90 (> 0.60)
+PKT0080,Pekalongan,Paket,1,1.7,28000,350,16470.58823529412,0.1851,0.4524,0.3625,-0.4169,0.3858,Transisi / Borderline,INTERMEDIATE_GAP_FILLER,Zona Fleksibel (Pengisi Celah),|u_max1 - u_max2| = 0.09 < 0.15
+PKT0081,Kebumen,Paket,4,95.9,260000,430,2711.157455683003,0.9965,0.0018,0.0016,0.6342,-0.1532,Klaster 1 (Skala Besar/Partai),BOTTOM_CENTER,Lantai Dasar - Tengah Gerbong,u1 = 1.00 (> 0.60)
+PKT0082,Cirebon,Paket,2,7.6,25500,219,3355.263157894737,0.0168,0.0497,0.9335,-0.2809,-0.0685,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.93 (> 0.60)
+PKT0083,Semarang,Paket,2,49.7,157500,440,3169.0140845070423,0.4088,0.3512,0.24,0.2505,0.0203,Transisi / Borderline,INTERMEDIATE_GAP_FILLER,Zona Fleksibel (Pengisi Celah),|u_max1 - u_max2| = 0.06 < 0.15
+PKT0084,Kutoarjo,Paket,1,2.4,32000,460,13333.333333333334,0.1433,0.5531,0.3036,-0.3048,0.434,Transisi Difus (Non-Dominan),INTERMEDIATE_GAP_FILLER,Zona Fleksibel (Pengisi Celah),u_max = 0.55 <= 0.60
+PKT0085,Tegal kota,Paket,2,45.7,129500,290,2833.698030634573,0.2527,0.2377,0.5096,0.1111,-0.1337,Transisi Difus (Non-Dominan),INTERMEDIATE_GAP_FILLER,Zona Fleksibel (Pengisi Celah),u_max = 0.51 <= 0.60
+PKT0086,Cirebon,Paket,1,5.0,25000,219,5000.0,0.0276,0.0921,0.8803,-0.3168,-0.0247,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.88 (> 0.60)
+PKT0088,Karawang,Paket,3,136.2,274000,75,2011.747430249633,0.6832,0.133,0.1838,0.6671,-0.6692,Klaster 1 (Skala Besar/Partai),BOTTOM_CENTER,Lantai Dasar - Tengah Gerbong,u1 = 0.68 (> 0.60)
+PKT0090,Surakarta-Solo,Paket,3,89.6,275500,571,3074.776785714286,0.9074,0.0553,0.0373,0.6995,0.0218,Klaster 1 (Skala Besar/Partai),BOTTOM_CENTER,Lantai Dasar - Tengah Gerbong,u1 = 0.91 (> 0.60)
+PKT0091,Kebumen,Paket,1,37.2,120500,430,3239.2473118279568,0.2008,0.4865,0.3126,0.1257,0.0552,Transisi Difus (Non-Dominan),INTERMEDIATE_GAP_FILLER,Zona Fleksibel (Pengisi Celah),u_max = 0.49 <= 0.60
+PKT0092,Surakarta-Solo,Paket,3,102.8,327000,571,3180.9338521400778,0.8694,0.0751,0.0556,0.843,-0.0269,Klaster 1 (Skala Besar/Partai),BOTTOM_CENTER,Lantai Dasar - Tengah Gerbong,u1 = 0.87 (> 0.60)
+PKT0093,Karawang,Paket,2,2.2,21500,75,9772.727272727272,0.1082,0.2379,0.6538,-0.479,-0.0688,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.65 (> 0.60)
+PKT0094,Malang,Paket,4,48.0,202000,810,4208.333333333333,0.3528,0.5039,0.1432,0.4971,0.4428,Transisi Difus (Non-Dominan),INTERMEDIATE_GAP_FILLER,Zona Fleksibel (Pengisi Celah),u_max = 0.50 <= 0.60
+PKT0095,Tegal kota,Paket,1,8.3,28500,290,3433.734939759036,0.0384,0.1525,0.8091,-0.2359,0.0092,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.81 (> 0.60)
+PKT0096,Malang,Paket,1,16.4,67500,810,4115.8536585365855,0.0815,0.8259,0.0925,0.1335,0.5671,Klaster 2 (Paket Ritel Minimum),TOP_NEAR_DOOR,Lapisan Atas / Dekat Pintu,u2 = 0.83 (> 0.60)
+PKT0097,Bogor,Paket,2,20.3,42000,60,2068.965517241379,0.0292,0.0439,0.9268,-0.2615,-0.3115,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.93 (> 0.60)
+PKT0098,Cirebon,Paket,2,5.0,26000,219,5200.0,0.0298,0.1001,0.8701,-0.318,-0.0206,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.87 (> 0.60)
+PKT0099,Tasikmalaya,Paket,2,11.2,30500,265,2723.214285714286,0.0313,0.1001,0.8687,-0.2225,-0.0425,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.87 (> 0.60)
+PKT0100,Bandung,Paket,4,110.5,242500,155,2194.5701357466064,0.7605,0.0983,0.1412,0.5353,-0.5006,Klaster 1 (Skala Besar/Partai),BOTTOM_CENTER,Lantai Dasar - Tengah Gerbong,u1 = 0.76 (> 0.60)
+PKT0102,Malang,Paket,3,27.8,115000,810,4136.690647482014,0.13,0.7636,0.1064,0.2632,0.5223,Klaster 2 (Paket Ritel Minimum),TOP_NEAR_DOOR,Lapisan Atas / Dekat Pintu,u2 = 0.76 (> 0.60)
+PKT0103,Kutoarjo,Paket,1,9.3,33000,460,3548.387096774193,0.058,0.6769,0.2651,-0.1346,0.1962,Klaster 2 (Paket Ritel Minimum),TOP_NEAR_DOOR,Lapisan Atas / Dekat Pintu,u2 = 0.68 (> 0.60)
+PKT0107,Jakarta Pusat,Paket,3,39.0,77000,25,1974.3589743589744,0.0929,0.0931,0.8139,-0.1344,-0.4118,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.81 (> 0.60)
+PKT0108,Tasikmalaya,Paket,3,50.4,132500,265,2628.968253968254,0.2873,0.2133,0.4994,0.1276,-0.179,Transisi Difus (Non-Dominan),INTERMEDIATE_GAP_FILLER,Zona Fleksibel (Pengisi Celah),u_max = 0.50 <= 0.60
+PKT0109,Bekasi,Paket,1,45.8,93500,45,2041.4847161572054,0.1304,0.1124,0.7573,-0.0661,-0.411,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.76 (> 0.60)
+PKT0110,Kutoarjo,Paket,2,11.0,35500,460,3227.2727272727275,0.0626,0.6594,0.278,-0.1181,0.1838,Klaster 2 (Paket Ritel Minimum),TOP_NEAR_DOOR,Lapisan Atas / Dekat Pintu,u2 = 0.66 (> 0.60)
+PKT0112,Surabaya,Paket,1,23.5,88000,725,3744.68085106383,0.066,0.8619,0.0721,0.1596,0.4395,Klaster 2 (Paket Ritel Minimum),TOP_NEAR_DOOR,Lapisan Atas / Dekat Pintu,u2 = 0.86 (> 0.60)
+PKT0113,Kutoarjo,Paket,3,93.5,268000,460,2866.3101604278077,0.99,0.0054,0.0045,0.6495,-0.1132,Klaster 1 (Skala Besar/Partai),BOTTOM_CENTER,Lantai Dasar - Tengah Gerbong,u1 = 0.99 (> 0.60)
+PKT0114,Kebumen,Paket,2,8.0,31000,430,3875.0,0.06,0.6016,0.3384,-0.1646,0.1742,Klaster 2 (Paket Ritel Minimum),TOP_NEAR_DOOR,Lapisan Atas / Dekat Pintu,u2 = 0.60 (> 0.60)
+PKT0115,Yogyakarta,Paket,1,19.6,68500,517,3494.8979591836733,0.0495,0.8283,0.1223,0.0022,0.2198,Klaster 2 (Paket Ritel Minimum),TOP_NEAR_DOOR,Lapisan Atas / Dekat Pintu,u2 = 0.83 (> 0.60)
+PKT0116,Surabaya,Paket,2,9.2,38000,725,4130.434782608696,0.0428,0.8893,0.0679,0.0065,0.5015,Klaster 2 (Paket Ritel Minimum),TOP_NEAR_DOOR,Lapisan Atas / Dekat Pintu,u2 = 0.89 (> 0.60)
+PKT0117,Cirebon,Paket,4,18.1,46500,219,2569.0607734806626,0.0165,0.0386,0.9449,-0.1866,-0.12,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.94 (> 0.60)
+PKT0118,Bogor,Paket,1,16.7,36000,60,2155.688622754491,0.0265,0.0422,0.9313,-0.2894,-0.2984,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.93 (> 0.60)
+PKT0119,Malang,Paket,2,50.3,202000,810,4015.9045725646124,0.3689,0.4878,0.1433,0.5106,0.4327,Transisi / Borderline,INTERMEDIATE_GAP_FILLER,Zona Fleksibel (Pengisi Celah),|u_max1 - u_max2| = 0.12 < 0.15
+PKT0121,Surabaya,Paket,4,19.0,77000,725,4052.6315789473683,0.0484,0.8924,0.0593,0.1164,0.4616,Klaster 2 (Paket Ritel Minimum),TOP_NEAR_DOOR,Lapisan Atas / Dekat Pintu,u2 = 0.89 (> 0.60)
+PKT0123,Bandung,Paket,4,33.5,77500,155,2313.4328358208954,0.0496,0.066,0.8844,-0.0948,-0.2463,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.88 (> 0.60)
+PKT0124,Depok,Paket,2,6.4,21000,40,3281.25,0.0289,0.0527,0.9184,-0.3884,-0.264,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.92 (> 0.60)
+PKT0125,Jakarta Timur,Paket,2,7.7,21000,30,2727.272727272727,0.0334,0.0578,0.9088,-0.3799,-0.2908,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.91 (> 0.60)
+PKT0126,Jakarta Pusat,Paket,1,3.6,21000,25,5833.333333333333,0.0501,0.0976,0.8523,-0.4451,-0.2161,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.85 (> 0.60)
+PKT0127,Cimahi,Paket,2,49.7,115500,148,2323.943661971831,0.1871,0.1436,0.6693,0.0388,-0.3079,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.67 (> 0.60)
+PKT0128,Bandung,Paket,2,8.7,24500,155,2816.091954022989,0.0107,0.0246,0.9647,-0.304,-0.154,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.96 (> 0.60)
+PKT0129,Cirebon,Paket,1,13.4,35500,219,2649.2537313432836,0.0157,0.0405,0.9439,-0.2276,-0.1025,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.94 (> 0.60)
+PKT0130,Tegal kota,Paket,2,4.7,28500,290,6063.829787234043,0.0556,0.2648,0.6796,-0.2894,0.0774,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.68 (> 0.60)
+PKT0131,Surabaya,Paket,2,13.2,52000,725,3939.3939393939395,0.0435,0.8935,0.063,0.0505,0.4823,Klaster 2 (Paket Ritel Minimum),TOP_NEAR_DOOR,Lapisan Atas / Dekat Pintu,u2 = 0.89 (> 0.60)
+PKT0132,Kutoarjo,Paket,2,7.7,31000,460,4025.974025974026,0.0529,0.7014,0.2456,-0.152,0.2116,Klaster 2 (Paket Ritel Minimum),TOP_NEAR_DOOR,Lapisan Atas / Dekat Pintu,u2 = 0.70 (> 0.60)
+PKT0133,Kutoarjo,Paket,1,3.6,32000,460,8888.888888888889,0.0747,0.6878,0.2375,-0.2374,0.331,Klaster 2 (Paket Ritel Minimum),TOP_NEAR_DOOR,Lapisan Atas / Dekat Pintu,u2 = 0.69 (> 0.60)
+PKT0134,Cikampek,Paket,1,50.5,113500,95,2247.5247524752476,0.1799,0.1335,0.6866,0.0121,-0.3697,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.69 (> 0.60)
+PKT0135,Cikampek,Paket,2,4.8,22000,95,4583.333333333334,0.0214,0.0472,0.9314,-0.3831,-0.17,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.93 (> 0.60)
+PKT0137,Pekalongan,Paket,2,92.6,234000,350,2526.9978401727863,0.963,0.0179,0.0191,0.5367,-0.2287,Klaster 1 (Skala Besar/Partai),BOTTOM_CENTER,Lantai Dasar - Tengah Gerbong,u1 = 0.96 (> 0.60)
+PKT0138,Bogor,Paket,2,11.6,25500,60,2198.2758620689656,0.0274,0.047,0.9256,-0.3309,-0.2809,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.93 (> 0.60)
+PKT0139,Malang,Paket,2,14.1,59500,810,4219.858156028369,0.077,0.8309,0.0921,0.1083,0.578,Klaster 2 (Paket Ritel Minimum),TOP_NEAR_DOOR,Lapisan Atas / Dekat Pintu,u2 = 0.83 (> 0.60)
+PKT0140,Tasikmalaya,Paket,1,2.3,27500,265,11956.521739130436,0.1344,0.4112,0.4545,-0.3976,0.1887,Transisi / Borderline,INTERMEDIATE_GAP_FILLER,Zona Fleksibel (Pengisi Celah),|u_max1 - u_max2| = 0.04 < 0.15
+PKT0141,Surabaya,Paket,3,36.5,137500,725,3767.123287671233,0.1695,0.7159,0.1146,0.3001,0.39,Klaster 2 (Paket Ritel Minimum),TOP_NEAR_DOOR,Lapisan Atas / Dekat Pintu,u2 = 0.72 (> 0.60)
+PKT0142,Cirebon,Paket,2,4.3,25000,219,5813.9534883720935,0.0389,0.1337,0.8274,-0.3314,-0.0047,Klaster 3 (Pengiriman Menengah),MIDDLE_LAYER,Lapisan Tengah Gerbong,u3 = 0.83 (> 0.60)
+PKT0144,Surabaya,Paket,3,68.7,232000,725,3377.0014556040755,0.6023,0.2791,0.1186,0.6092,0.2672,Klaster 1 (Skala Besar/Partai),BOTTOM_CENTER,Lantai Dasar - Tengah Gerbong,u1 = 0.60 (> 0.60)

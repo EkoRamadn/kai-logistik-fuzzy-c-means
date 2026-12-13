@@ -1,0 +1,68 @@
+no paket,outlet tujuan,kiriman,koli,berat,biaya kirim,Jarak
+PKT0001,Tegal kota,Peket,1,5,"25,000",560
+PKT0002,Yogyakarta,Sepeda Motor,1,150,"270,000",290
+PKT0003,Semarang,Sepeda Motor,1,150,"315,000",375
+PKT0004,Bekasi,Paket,1,7,"43,000",825
+PKT0005,Yogyakarta,Sepeda Motor,1,180,"324,000",290
+PKT0006,Bekasi,Hewan,1,10,"100,000",825
+PKT0007,Bandung,Paket,1,5,"27,000",880
+PKT0008,Kulonprogo(kab),Hewan,6,48,"183,600",330
+PKT0009,Sukabumi(kota),Hewan,1,8,"100,000",980
+PKT0010,Cimahi,Paket,1,19,"77,000",890
+PKT0011,Sukoharjo(kab),Elektronik,1,14,"108,000",255
+PKT0012,Tangerang,Hewan,3,24,"154,600",890
+PKT0013,Bekasi,Hewan,2,40,"214,000",825
+PKT0014,Madiun,Paket,2,5,"24,800",125
+PKT0015,Jakarta Timur ,Paket,1,4,"21,700",840
+PKT0016,Karawang,Sepeda Motor,1,180,"594,000",790
+PKT0017,Indramayu,Hewan,1,12,"106,000",730
+PKT0018,Cimahi,Paket,1,19,"77,000",890
+PKT0019,Pekalongan,Paket,3,35,"107,000",470
+PKT0020,Bekasi,Paket,5,50,"202,000",825
+PKT0021,Bandung,Hewan,1,20,"129,000",880
+PKT0022,Pekalongan,Paket,3,35,"107,500",470
+PKT0023,Purwokerto,Paket,2,15,"62,000",490
+PKT0024,Tegal kota,Paket,2,30,"100,000",560
+PKT0025,Depok ,Paket,1,15,"69,000",870
+PKT0026,Jakarta Pusat ,Hewan,1,20,"135,000",855
+PKT0027,Bandung,Paket,1,1,"15,000",880
+PKT0028,Garut ,Hewan,1,15,"144,000",945
+PKT0029,Tegal kota,Paket,1,15,"62,500",560
+PKT0030,Citampek,Hewan,1,10,"100,000",770
+PKT0031,Bekasi,Hewan,1,13,"111,400",825
+PKT0032,Tegal kota,Hewan,1,12,"108,000",560
+PKT0033,Jakarta Pusat ,Hewan,1,14,"114,000",855
+PKT0034,Kota Administrasi,Paket,2,50,"132,200",
+PKT0035,Kutoarjo,Paket,1,11,"52,000",350
+PKT0036,Kebumen,Hewan,1,10,"100,000",400
+PKT0037,Kota Administrasi,Paket,3,29,"89,900",
+PKT0038,Tasikmalaya,Paket,1,30,"102,000",650
+PKT0039,Yogyakarta,Paket,1,6,"30,600",290
+PKT0040,Cikampek,Hewan,1,12,"106,400",770
+PKT0041,Indramayu,Paket,1,10,"50,000",730
+PKT0042,Surakarta-Solo,Paket,5,85,"177,500",245
+PKT0043,Jakarta Pusat ,Hewan,1,15,"117,500",855
+PKT0044,Citampek,Paket,1,5,"27,000",770
+PKT0045,Bandung,Paket,1,4,"21,200",880
+PKT0046,Bandung,Paket,2,17,"70,300",880
+PKT0047,Bogor,Paket,1,10,"50,000",900
+PKT0048,Bangkalan Kab,Paket,1,16,"62,000",210
+PKT0049,Kendal kab,Hewan,1,16,"166,700",410
+PKT0050,Jakarta Barat,Hewan,1,12,"107,000",860
+PKT0051,Garut kab,Hewan,1,11,"102,000",945
+PKT0052,Karawang,Hewan,1,28,"159,400",790
+PKT0053,Semarang,Sepeda Motor,1,150,"315,000",375
+PKT0054,Bogor,Paket,1,11,"54,000",900
+PKT0055,Jakarta Barat,Hewan,1,18,"128,000",860
+PKT0056,Magelang,Hewan,3,52,"138,200",340
+PKT0057,Depok ,Hewan,1,11,"103,900",870
+PKT0058,Indramayu,Hewan,1,14,"112,000",730
+PKT0059,KEBUMEN,Hewan,1,44,"171,400",400
+PKT0060,Purwokerto,Hewan,1,14,"109,600",490
+PKT0061,Yogyakarta,Paket,2,92,,290
+PKT0062,Cirebon,Paket,2,30,,670
+PKT0063,Jakarta Pusat ,Paket,38,622,,855
+PKT0064,Depok ,Paket,9,221,"872,900",870
+PKT0065,Cilacap,Paket,1,13,"56,000",520
+PKT0066,Yogyakarta,Paket,1,5,"25,400",290
+PKT0067,Tegal kota,Paket,2,8,"44,000",560
