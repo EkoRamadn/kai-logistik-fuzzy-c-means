@@ -66,3 +66,80 @@ PKT0064,Depok ,Paket,9,221,"872,900",870
 PKT0065,Cilacap,Paket,1,13,"56,000",520
 PKT0066,Yogyakarta,Paket,1,5,"25,400",290
 PKT0067,Tegal kota,Paket,2,8,"44,000",560
+PKT0068,Pasuruan(kab),Paket,1,19,"63,500",140
+PKT0069,Bandung,Hewan,1,12,"105,800",880
+PKT0070,Garut(kab),Hewan,1,12,"105,600",945
+PKT0071,Surakarta-Solo,Hewan,1,10,"100,000",245
+PKT0072,Bogor,Hewan,1,15,"120,000",900
+PKT0073,Bandung,Hewan,1,16,"117,400",880
+PKT0074,Bandung,Hewan,1,13,"108,700",880
+PKT0075,Sukabumi(kota),Paket,4,132,"513,600",980
+PKT0076,Jakarta Pusat,Hewan,1,16,"121,000",855
+PKT0077,Jakarta Pusat,Hewan,1,10,"100,000",855
+PKT0078,Bandung,Hewan,1,16,"117,400",880
+PKT0079,Tasikmalaya,Hewan,1,18,"120,800",650
+PKT0080,Bandung,Hewan,2,30,"158,000",880
+PKT0081,Bandung,Hewan,1,16,"117,400",880
+PKT0082,Bandung,Hewan,1,26,"146,400",880
+PKT0083,Pekalongan,Hewan,1,16,"113,800",470
+PKT0084,Bekasi,Hewan,1,14,"115,200",825
+PKT0085,Jakarta Pusat,Hewan,1,13,"110,500",855
+PKT0086,Tasikmalaya,Hewan,1,14,"110,400",650
+PKT0087,Bandung,Hewan,1,14,"111,600",880
+PKT0088,Pasuruan(kab),Hewan,1,6,"100,000",140
+PKT0089,Bandung,Hewan,1,13,"108,700",880
+PKT0090,Kebumen,Hewan,1,18,"116,800",400
+PKT0091,Kroya,Hewan,1,20,"122,000",450
+PKT0092,Banjar,Hewan,1,16,"114,400",595
+PKT0093,Jakarta Pusat,Hewan,1,16,"121,000",855
+PKT0094,Surakarta-Solo,Hewan,2,39,"149,300",245
+PKT0095,Jakarta Barat,Hewan,1,10,"100,000",860
+PKT0096,Karawang,Hewan,1,10,"100,000",790
+PKT0097,Bekasi,Hewan,1,10,"100,000",825
+PKT0098,Bekasi,Hewan,1,10,"100,000",825
+PKT0099,Kroya,Hewan,1,16,"113,200",450
+PKT0100,Bandung,Hewan,1,30,"158,000",880
+PKT0101,Depok,Hewan,1,10,"100,000",870
+PKT0102,Garut(kab),Hewan,1,24,"139,200",945
+PKT0103,Bandung,Hewan,1,14,"111,600",880
+PKT0104,Serang,Hewan,1,24,"161,600",950
+PKT0105,Yogyakarta,Hewan,1,20,"118,000",290
+PKT0106,Bandung,Paket,3,84,"264,600",880
+PKT0107,Kroya,Paket,3,28,"89,600",450
+PKT0108,Cikampek,Paket,1,34,"126,800",770
+PKT0109,Sidoarjo,Sepeda Motor,1,150,"270,000",155
+PKT0110,Jember,Sepeda Motor,1,150,"300,000",250
+PKT0111,Bekasi,Paket,1,6,"50,000",825
+PKT0112,Sidoarjo,Hewan,1,15,"109,000",155
+PKT0113,Bandung,Hewan,1,22,"134,800",880
+PKT0114,Jakarta Pusat,Hewan,1,16,"121,000",855
+PKT0115,Bandung,Hewan,1,16,"117,400",880
+PKT0116,Sukabumi(kota),Hewan,1,10,"100,000",980
+PKT0117,Pemalang,Hewan,1,10,"100,000",515
+PKT0118,Klaten(kab),Hewan,1,10,"100,000",265
+PKT0119,Banjar,Hewan,1,16,"114,400",595
+PKT0120,Brebes(kab),Hewan,1,16,"117,400",585
+PKT0121,Garut(kab),Hewan,1,15,"114,000",945
+PKT0122,Sukabumi(kota),Hewan,4,76,"350,800",980
+PKT0123,Jakarta Pusat,Hewan,1,16,"121,000",855
+PKT0124,Bandung,Paket,1,9,"50,000",880
+PKT0125,Cikampek,Paket,1,18,"75,600",770
+PKT0126,Pemalang,Paket,1,20,"76,000",515
+PKT0127,Sukoharjo(kab),Hewan,1,10,"100,000",255
+PKT0128,Bandung,Hewan,1,13,"108,700",880
+PKT0129,Bekasi,Paket,1,10,"50,000",825
+PKT0130,Bandung,Hewan,2,30,"158,000",880
+PKT0131,Bandung,Hewan,1,10,"100,000",880
+PKT0132,Lawang,Paket,1,40,"110,000",100
+PKT0133,Bandung,Hewan,1,18,"123,200",880
+PKT0134,Garut(kab),Hewan,5,110,"380,000",945
+PKT0135,Garut(kab),Hewan,2,48,"206,400",945
+PKT0136,Garut(kab),Hewan,1,20,"128,000",945
+PKT0137,Subang(kab),Hewan,1,16,"121,000",740
+PKT0138,Garut(kab),Hewan,1,16,"116,800",945
+PKT0139,Indramayu,Hewan,1,20,"130,000",730
+PKT0140,Cianjur(kab),Hewan,1,28,"175,600",930
+PKT0141,Indramayu,Hewan,2,30,"160,000",730
+PKT0142,Bandung,Hewan,2,34,"169,600",880
+PKT0143,Depok,Hewan,1,34,"193,600",870
+PKT0144,Garut(kab),Hewan,3,90,"324,000",945
