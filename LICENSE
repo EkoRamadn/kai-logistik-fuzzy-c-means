@@ -1,21 +1,60 @@
-MIT License
+# Exclnt-Org Personal Learning License (EPLL)
+Version 1.0
 
 Copyright (c) 2026 Exclnt-Org
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+## 1. Ownership
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+All source code, documentation, designs, assets, and other materials contained in this repository are the intellectual property of Exclnt-Org or their respective copyright holders.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+All rights are reserved unless explicitly stated otherwise.
+
+## 2. Permitted Use
+
+Permission is granted to individuals to:
+
+- View and read the source code for educational purposes.
+- Download and run the software locally for personal learning.
+- Study the architecture, implementation, and programming techniques.
+
+This permission is strictly limited to personal, non-commercial learning.
+
+## 3. Restrictions
+
+Without prior written permission from Exclnt-Org, you may NOT:
+
+- Fork, redistribute, republish, or share copies of this repository.
+- Use the source code or substantial portions of it in other projects.
+- Use this software or its source code as part of academic assignments, final projects, theses, dissertations, journals, scientific publications, or other academic works.
+- Modify and publish derivative works based on this software.
+- Claim ownership or authorship of the original software.
+- Sell, sublicense, or commercially exploit this software.
+- Upload or distribute this source code through other platforms or repositories.
+
+## 4. Permission Requests
+
+Any use beyond the permitted personal learning purposes requires prior written authorization from the copyright owner.
+
+Permission requests should be directed to Exclnt-Org through its official communication channels.
+
+Exclnt-Org reserves the right to approve or reject permission requests.
+
+## 5. Copyright Attribution
+
+All copyright notices, ownership statements, and license information must remain intact in any authorized copies or distributions.
+
+## 6. Disclaimer
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE, TO THE EXTENT PERMITTED BY APPLICABLE LAW.
+
+## 7. Termination
+
+Any permission granted under this license terminates automatically upon violation of its terms.
+
+## 8. All Rights Reserved
+
+All rights not expressly granted under this license are reserved by Exclnt-Org.
+
+Unauthorized use, reproduction, distribution, or exploitation of this software may constitute copyright infringement.
